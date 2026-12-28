@@ -125,7 +125,7 @@ const SHARED = {
       "profilePrintHelp": "Selecciona PDF y elige Guardar como PDF en el diálogo de impresión."
     },
     "footer": {
-      "updated": "Última actualización: octubre de 2026"
+      "updated": "Última actualización: diciembre de 2026"
     }
   },
   "en": {
@@ -241,7 +241,7 @@ const SHARED = {
       "profilePrintHelp": "Select PDF and choose Save as PDF in the print dialog."
     },
     "footer": {
-      "updated": "Last updated: October 2026"
+      "updated": "Last updated: December 2026"
     }
   }
 };
@@ -503,6 +503,16 @@ const PROJECTS = {
 const QA_CASES = {
   "es": [
     {
+      "name": "Urban Grocers · Sprint 6",
+      "role": "Pruebas de API y bases de datos",
+      "period": "2026 · formación en curso",
+      "about": "TripleTen · proyecto académico en curso",
+      "work": [
+        "Ejecuté solicitudes REST con Postman, comprobé respuestas HTTP y registré identificadores de pedidos y almacenes; practico consultas SQL para verificar registros y persistencia."
+      ],
+      "result": "Registro de evidencias, resultados esperados y observados en el seguimiento del proyecto."
+    },
+    {
       "name": "Urban Routes · Sprint 1",
       "role": "Pruebas de regresión",
       "period": "sep 2026 - formación en curso",
@@ -526,6 +536,16 @@ const QA_CASES = {
     }
   ],
   "en": [
+    {
+      "name": "Urban Grocers · Sprint 6",
+      "role": "API and database testing",
+      "period": "2026 · training in progress",
+      "about": "TripleTen · academic project in progress",
+      "work": [
+        "I executed REST requests with Postman, checked HTTP responses and recorded order and warehouse identifiers; I practice SQL queries to verify records and persistence."
+      ],
+      "result": "Recorded evidence and expected versus observed results in the project log."
+    },
     {
       "name": "Urban Routes · Sprint 1",
       "role": "Regression testing",
@@ -581,11 +601,11 @@ const TECH_SKILLS = {
       ]
     },
     {
-      "category": "Práctica académica en curso",
+      "category": "Diseño de pruebas y fundamentos",
       "items": [
         "Clases de equivalencia",
         "Valores límite",
-        "Combinaciones por pares",
+        "Combinaciones por pares y tablas de decisión",
         "Fundamentos Agile/Scrum"
       ]
     },
@@ -594,7 +614,10 @@ const TECH_SKILLS = {
       "items": [
         "Codex y Claude",
         "Git/GitHub en el flujo asistido",
-        "Hojas de cálculo",
+        "Excel y Google Sheets",
+        "Postman, Swagger, HTTP y REST",
+        "SQL: consultas y validación de registros",
+        "Python en formación",
         "DevTools: solicitudes y estados HTTP"
       ]
     }
@@ -628,11 +651,11 @@ const TECH_SKILLS = {
       ]
     },
     {
-      "category": "Academic practice in progress",
+      "category": "Test design and fundamentals",
       "items": [
         "Equivalence classes",
         "Boundary values",
-        "Pairwise combinations",
+        "Pairwise combinations and decision tables",
         "Agile/Scrum fundamentals"
       ]
     },
@@ -641,7 +664,10 @@ const TECH_SKILLS = {
       "items": [
         "Codex and Claude",
         "Git/GitHub in the assisted workflow",
-        "Spreadsheets",
+        "Excel and Google Sheets",
+        "Postman, Swagger, HTTP and REST",
+        "SQL: queries and record validation",
+        "Python studies in progress",
         "DevTools: requests and HTTP status codes"
       ]
     }
@@ -804,11 +830,11 @@ const DEGREES = {
 const QA_METHOD = {
   "es": [
     "Delimito el fragmento de requisitos y diseño que se quiere revisar y preparo instrucciones para que la IA señale vacíos o inconsistencias. Contrasto las propuestas con las fuentes: lo que no está especificado se registra como pregunta. La ejecución manual y la evidencia del comportamiento de la aplicación permiten comprobar el resultado real.",
-    "En el Sprint 3 de TripleTen practico clases de equivalencia, valores límite y combinaciones por pares. También preparé un prompt de tabla de decisiones basada en requisitos. La IA apoya el análisis; los ejercicios siguen en desarrollo y revisión."
+    "En el Sprint 3 de TripleTen practiqué clases de equivalencia, valores límite, combinaciones por pares y tablas de decisión. Actualmente curso el Sprint 6: pruebo APIs REST con Postman y estudio consultas SQL para verificar registros y contrastar evidencia con los resultados esperados."
   ],
   "en": [
     "I define the specific requirements and design fragment to review and prepare instructions for AI to identify gaps or inconsistencies. I check suggestions against the sources, turning unspecified behavior into questions. Manual execution and evidence of actual application behavior are used to verify the result.",
-    "In TripleTen Sprint 3, I am practicing equivalence classes, boundary values and pairwise combinations. I also prepared a prompt for a requirements-based decision table. AI supports the analysis; these exercises remain in development and review."
+    "In TripleTen Sprint 3, I practiced equivalence classes, boundary values, pairwise combinations and decision tables. I am currently working on Sprint 6: testing REST APIs with Postman and studying SQL queries to verify records and compare evidence against expected results."
   ]
 };
 
@@ -816,7 +842,7 @@ const TECH_TRAINING = {
   "es": [
     {
       "title": "QA Engineering · formación en curso",
-      "institution": "TripleTen · QA manual y asistido por IA; proyectos académicos de sprints 1 y 2, ejercicios de sprint 3; fundamentos Agile/Scrum.",
+      "institution": "TripleTen · QA funcional, diseño de pruebas, API REST con Postman y fundamentos de SQL (Sprint 6 en curso); Agile/Scrum.",
       "year": "sep 2026 - en curso"
     },
     {
@@ -828,7 +854,7 @@ const TECH_TRAINING = {
   "en": [
     {
       "title": "QA Engineering · training in progress",
-      "institution": "TripleTen · manual and AI-assisted QA; academic projects from sprints 1 and 2, sprint 3 exercises; Agile/Scrum fundamentals.",
+      "institution": "TripleTen · Functional QA, test design, REST APIs with Postman and SQL fundamentals (Sprint 6 in progress); Agile/Scrum.",
       "year": "Sep 2026 - in progress"
     },
     {
@@ -844,11 +870,11 @@ const PROFILE_CONTENT = {
     "tecnologia": {
       "meta": {
         "title": "Gibson Rosales · Desarrollo web con IA y QA manual y asistido por IA",
-        "description": "Creo aplicaciones web con herramientas y agentes de IA como Codex y Claude: defino el comportamiento esperado, doy instrucciones, reviso el resultado funcional y solicito correcciones. Complemento esta práctica con formación en QA Engineering en TripleTen, donde ejecuto pruebas manuales, documento defectos y utilizo IA como apoyo al análisis y diseño de pruebas. Mi aportación se centra en entender el problema, dirigir el trabajo asistido y comprobar el producto.",
+        "description": "QA Engineer en formación en TripleTen. Desde mayo de 2026 enfoco mi transición a TI en soluciones con IA, estudio de Python y pruebas de software. Diseño y ejecuto pruebas funcionales y de regresión, documento defectos reproducibles y practico validación de APIs REST con Postman y datos con SQL (Sprint 6 en curso). Busco oportunidades para contribuir a proyectos reales y seguir aprendiendo.",
         "pdfName": "GibsonRosalesTecnologiaES"
       },
       "about": [
-        "Creo aplicaciones web con herramientas y agentes de IA como Codex y Claude: defino el comportamiento esperado, doy instrucciones, reviso el resultado funcional y solicito correcciones. Complemento esta práctica con formación en QA Engineering en TripleTen, donde ejecuto pruebas manuales, documento defectos y utilizo IA como apoyo al análisis y diseño de pruebas. Mi aportación se centra en entender el problema, dirigir el trabajo asistido y comprobar el producto."
+        "QA Engineer en formación en TripleTen. Desde mayo de 2026 enfoco mi transición a TI en soluciones con IA, estudio de Python y pruebas de software. Diseño y ejecuto pruebas funcionales y de regresión, documento defectos reproducibles y practico validación de APIs REST con Postman y datos con SQL (Sprint 6 en curso). Busco oportunidades para contribuir a proyectos reales y seguir aprendiendo."
       ],
       "sections": [
         {
@@ -1047,11 +1073,11 @@ const PROFILE_CONTENT = {
     "tecnologia": {
       "meta": {
         "title": "Gibson Rosales · AI-assisted web development and manual and AI-assisted QA",
-        "description": "I create web applications using AI tools and agents such as Codex and Claude: I define expected behavior, give instructions, review functional results and request corrections. I complement this practice with QA Engineering training at TripleTen, where I execute manual tests, document defects and use AI to support test analysis and design. My contribution focuses on understanding the problem, directing assisted work and checking the product.",
+        "description": "QA Engineer in training at TripleTen. Since May 2026, I have focused my transition into IT on AI-assisted solutions, Python studies and software testing. I design and execute functional and regression tests, document reproducible defects and practice REST API validation with Postman and data validation with SQL (Sprint 6 in progress). I seek opportunities to contribute to real projects and keep learning.",
         "pdfName": "GibsonRosalesTecnologiaEN"
       },
       "about": [
-        "I create web applications using AI tools and agents such as Codex and Claude: I define expected behavior, give instructions, review functional results and request corrections. I complement this practice with QA Engineering training at TripleTen, where I execute manual tests, document defects and use AI to support test analysis and design. My contribution focuses on understanding the problem, directing assisted work and checking the product."
+        "QA Engineer in training at TripleTen. Since May 2026, I have focused my transition into IT on AI-assisted solutions, Python studies and software testing. I design and execute functional and regression tests, document reproducible defects and practice REST API validation with Postman and data validation with SQL (Sprint 6 in progress). I seek opportunities to contribute to real projects and keep learning."
       ],
       "sections": [
         {
